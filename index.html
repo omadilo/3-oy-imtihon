@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Where in the world?</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <section class="kirishi">
       <div class="header">
         <p class="logo">Where in the world?</p>
-        <div class="dark-mode">
-          <img class="oy-img" src="./images/oy.png" alt="" />
+        <div class="dark-modee">
+          <img class="oy-img" src="./images/oy.png" alt="oy" />
           <button class="dark-btn">Dark Mode</button>
         </div>
       </div>
@@ -25,10 +25,11 @@
 
           <div class="filter-box">
             <div class="filter-btn">
-              <span>Filter by Region</span>
+              <span class="filter-text">Filter by Region</span>
               <img src="./images/strelka.png" alt="" />
             </div>
             <ul class="filter-list">
+              <li>All</li>
               <li>Africa</li>
               <li>America</li>
               <li>Asia</li>
@@ -41,11 +42,10 @@
         <div class="cards">
           <div class="card">
             <img class="flag" src="./images/germanya.png" alt="" />
-
             <div class="card-info">
               <h3>Germany</h3>
               <p><span>Population:</span> 81,770,900</p>
-              <p><span>Region:</span> Europe</p>
+              <p class="region-text"><span>Region:</span> Europe</p>
               <p><span>Capital:</span> Berlin</p>
             </div>
           </div>
@@ -55,7 +55,7 @@
             <div class="card-info">
               <h3>United States of America</h3>
               <p><span>Population:</span> 323,947,000</p>
-              <p><span>Region:</span> Americas</p>
+              <p class="region-text"><span>Region:</span> Americas</p>
               <p><span>Capital:</span> Washington, D.C.</p>
             </div>
           </div>
@@ -65,7 +65,7 @@
             <div class="card-info">
               <h3>Brazil</h3>
               <p><span>Population:</span> 206,135,893</p>
-              <p><span>Region:</span> Americas</p>
+              <p class="region-text"><span>Region:</span> Americas</p>
               <p><span>Capital:</span> Brasília</p>
             </div>
           </div>
@@ -75,7 +75,7 @@
             <div class="card-info">
               <h3>Iceland</h3>
               <p><span>Population:</span> 334,300</p>
-              <p><span>Region:</span> Europe</p>
+              <p class="region-text"><span>Region:</span> Europe</p>
               <p><span>Capital:</span> Reykjavik</p>
             </div>
           </div>
@@ -85,7 +85,7 @@
             <div class="card-info">
               <h3>Afghanistan</h3>
               <p><span>Population:</span> 27,657,145</p>
-              <p><span>Region:</span> Asia</p>
+              <p class="region-text"><span>Region:</span> Asia</p>
               <p><span>Capital:</span> Kabul</p>
             </div>
           </div>
@@ -95,7 +95,7 @@
             <div class="card-info">
               <h3>Åland Islands</h3>
               <p><span>Population:</span> 28,875</p>
-              <p><span>Region:</span> Europe</p>
+              <p class="region-text"><span>Region:</span> Europe</p>
               <p><span>Capital:</span> Mariehamn</p>
             </div>
           </div>
@@ -105,7 +105,7 @@
             <div class="card-info">
               <h3>Albania</h3>
               <p><span>Population:</span> 2,886,026</p>
-              <p><span>Region:</span> Europe</p>
+              <p class="region-text"><span>Region:</span> Europe</p>
               <p><span>Capital:</span> Tirana</p>
             </div>
           </div>
@@ -115,12 +115,14 @@
             <div class="card-info">
               <h3>Algeria</h3>
               <p><span>Population:</span> 40,400,000</p>
-              <p><span>Region:</span> Africa</p>
+              <p class="region-text"><span>Region:</span> Africa</p>
               <p><span>Capital:</span> Algiers</p>
             </div>
           </div>
         </div>
       </div>
     </section>
+
+    <script src="./app.js"></script>
   </body>
 </html>
